@@ -10,7 +10,7 @@ const CompletedTask = ({data}) => {
         <h2 className='mt-5 text-2xl font-semibold'>{data.taskTitle}</h2>
         <p className='mt-2 text-sm'>{data.taskDescription}</p>
         <div className='mt-2'>
-            <button className='w-full'>complete</button>
+            <button className='bg-green-900 w-full'>completed</button>
         </div>
       </div>
   )
